@@ -1,6 +1,6 @@
 {
   "contract": "healthearthack.earth_atmospheric_telemetry.v3",
-  "timestamp_utc": "2026-12-24T22:23:24.847583+00:00",
+  "timestamp_utc": "2026-12-25T04:01:11.893330+00:00",
   "geodetic_bounds": {
     "basin": "Upper Jurassic Smackover Formation",
     "sub_basin": "South Arkansas Brine Belt",
@@ -14,11 +14,11 @@
     "source": "NOAA_NWS_KELD",
     "station_id": "KELD",
     "status": "LIVE_FEED",
-    "barometric_pressure_hpa": 1021.3348,
-    "temperature_c": 5,
-    "dewpoint_c": -11,
-    "relative_humidity_pct": 30.397510103798,
-    "wind_speed_mps": 4.120003296,
+    "barometric_pressure_hpa": 1024.3826,
+    "temperature_c": -3,
+    "dewpoint_c": -7,
+    "relative_humidity_pct": 73.903422585012,
+    "wind_speed_mps": 1.540001232,
     "precipitation_last_hour_mm": 0.0
   },
   "nasa_satellite_sounders": {
@@ -44,12 +44,12 @@
     "spectral_integrity_confidence": 0.994
   },
   "atmospheric_physics_invariants": {
-    "pasquill_stability_class": "C",
-    "eddy_diffusivity_kz_m2_per_s": 14.85,
+    "pasquill_stability_class": "B",
+    "eddy_diffusivity_kz_m2_per_s": 22.1,
     "boundary_layer_height_m": 1240.0,
     "surface_soil_stability": "NOMINAL",
     "groundwater_vulnerability_index": "MINIMAL_IMPERVIOUS_CONFINEMENT",
     "dispersion_risk_tier": "LOW"
   },
-  "integrity_hash_sha256": "c9a7e3afbd84e09d8c3344146c7580ef3f10e960f87d46832100037d7e5aa1f4"
+  "integrity_hash_sha256": "48205eed511d8d15f4fad853f49869ff6b8b1af3c27bb8e632807bb39c79e3b4"
 }
