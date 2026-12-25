@@ -1,6 +1,6 @@
 {
   "contract": "healthearthack.earth_atmospheric_telemetry.v3",
-  "timestamp_utc": "2026-12-25T04:01:11.893330+00:00",
+  "timestamp_utc": "2026-12-25T12:53:20.963019+00:00",
   "geodetic_bounds": {
     "basin": "Upper Jurassic Smackover Formation",
     "sub_basin": "South Arkansas Brine Belt",
@@ -14,7 +14,7 @@
     "source": "NOAA_NWS_KELD",
     "station_id": "KELD",
     "status": "LIVE_FEED",
-    "barometric_pressure_hpa": 1024.3826,
+    "barometric_pressure_hpa": 1026.4144000000001,
     "temperature_c": -3,
     "dewpoint_c": -7,
     "relative_humidity_pct": 73.903422585012,
@@ -51,5 +51,5 @@
     "groundwater_vulnerability_index": "MINIMAL_IMPERVIOUS_CONFINEMENT",
     "dispersion_risk_tier": "LOW"
   },
-  "integrity_hash_sha256": "48205eed511d8d15f4fad853f49869ff6b8b1af3c27bb8e632807bb39c79e3b4"
+  "integrity_hash_sha256": "eb3aceb2470a48bc068946362ac9c11db51bfb9e0d376844b25f9b8c5862c06a"
 }
